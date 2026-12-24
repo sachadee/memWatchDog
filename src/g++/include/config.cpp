@@ -1,14 +1,12 @@
 // config.cpp
 #include "config.h"
 #include <windows.h>
-#include <shlwapi.h> // Necessário para PathRemoveFileSpecW
+#include <shlwapi.h> 
 
-// 1. Definição real das variáveis globais (com valores padrão iniciais)
 int cleanAt = 30;
 int suspendAt = 0;
 int loopSeconds = 4;
 
-// 2. Implementação das suas funções
 std::wstring GetConfigFilePath() {
     wchar_t buffer[MAX_PATH];
     GetModuleFileNameW(NULL, buffer, MAX_PATH);
