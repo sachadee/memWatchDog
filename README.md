@@ -10,7 +10,7 @@
 [![Platform](https://img.shields.io/badge/platform-Windows-lightgrey.svg)](#)
 [![C++](https://img.shields.io/badge/language-C++-orange.svg)](#)
 [![JS](https://img.shields.io/badge/language-JS_HTML_CSS-yellow.svg)](#)
-[![GitHub release](https://img.shields.io/github/v/release/SachaDe/memWatchDog?color=blue&label=latest%20release)](https://github.com/SachaDe/memWatchDog/releases/latest)
+[![GitHub release](https://img.shields.io/github/v/release/SachaDe/memWatchDog?color=blue&label=latest%20release)](https://github.com/SachaDee/memWatchDog/releases/latest)
 
 A Windows utility that monitors memory usage in real time, clears resource-heavy processes, and can temporarily suspend the process consuming the most RAM to prevent system freezes.
 Developed by  **SachaDee - 2026**.
