@@ -1,0 +1,18 @@
+# MemCleaner v1.0.0
+
+Primeira versão estável do utilitário 🧹 MemCleaner & Process Freezer.
+
+## Added
+- Estrutura modularizada em arquivos separados.
+- Ícone na bandeja mostrando uso de memória em tempo real.
+- Limpeza automática da memória quando o uso ultrapassa um limite configurável.
+- Suspensão temporária do processo que mais consome RAM.
+- Configurações persistentes em `config.ini`.
+- Diálogo para entrada de valores numéricos.
+- Documentação inicial (`README.md`, `LICENSE.md`, `.gitignore`, `CHANGELOG.md`).
+
+## Changed
+- Refatoração completa para maior legibilidade e manutenção.
+
+## Fixed
+- Correções em chamadas de API do Windows para manipulação de processos e memória.
