@@ -1,16 +1,15 @@
 // processWin.cpp
 #include "utils.h"
 #include "processWin.h"
-#include "config.h"   // Necessário se GetMemoryLoad() estiver aqui
+#include "config.h"
 #include <windows.h>
 #include <tlhelp32.h>
 #include <winternl.h>
-#include <psapi.h>     // Necessário para EmptyWorkingSet
+#include <psapi.h>
 #include <vector>
 #include <fstream>
 #include <string>
 
-// 1. Definição das variáveis de estado da limpeza
 int cleanCount = 0;
 int cleanTotal = 0;
 BOOL isAdmin = FALSE;
@@ -18,12 +17,8 @@ unsigned long long freedBytes = 0;
 int mmemL = 0;
 std::wstring suspendedProcessName = L"None";
 
-// 2. Funções externas que estão no main.cpp ou em outro utilitário
-// (Adicionei aqui como declaração externa para compilar sem erros)
-
 extern std::wstring getProcessUsingMostMemory();
 
-// 3. Estruturas internas para manipulação de janelas (as que já tínhamos)
 struct EnumWindowsData {
     DWORD targetPid;
     HWND foundHwnd;
@@ -61,7 +56,6 @@ void ChangeProcessWindowState(DWORD pid, int nCmdShow) {
     }
 }
 
-// 4. Suas novas funções de limpeza e privilégios
 BOOL EnablePrivilege(LPCWSTR privilegeName) {
     HANDLE hToken = NULL;
     if (!OpenProcessToken(GetCurrentProcess(), TOKEN_ADJUST_PRIVILEGES | TOKEN_QUERY, &hToken))
@@ -192,7 +186,6 @@ void DoClean() {
 typedef LONG(NTAPI* NtSuspendProcess)(IN HANDLE ProcessHandle);
 typedef LONG(NTAPI* NtResumeProcess)(IN HANDLE ProcessHandle);
 
-// Caso PROCESS_SUSPEND_RESUME não esteja definida nos headers padrões do MinGW:
 #ifndef PROCESS_SUSPEND_RESUME
 #define PROCESS_SUSPEND_RESUME (0x0800)
 #endif
