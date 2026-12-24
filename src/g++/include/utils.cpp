@@ -1,11 +1,11 @@
 // utils.cpp
 #include "utils.h"
-#include <psapi.h>     // Necessário para GetProcessMemoryInfo e PROCESS_MEMORY_COUNTERS
-#include <tlhelp32.h>  // Necessário para CreateToolhelp32Snapshot e PROCESSENTRY32W
-#include <sstream>     // Necessário para std::wstringstream
-#include <iomanip>     // Necessário para std::setprecision
-#include <iostream>    // Necessário para std::wcerr e std::endl
-#include <cstdlib>     // Necessário para std::exit
+#include <psapi.h>     
+#include <tlhelp32.h>
+#include <sstream>
+#include <iomanip>
+#include <iostream>
+#include <cstdlib>
 
 extern BOOL isAdmin; 
 
