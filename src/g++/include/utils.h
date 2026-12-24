@@ -5,7 +5,6 @@
 #include <windows.h>
 #include <string>
 
-// Protótipos das funções utilitárias
 bool single_instance(const char *name);
 std::wstring FormatBytes(unsigned long long bytes);
 std::wstring getProcessUsingMostMemory();
