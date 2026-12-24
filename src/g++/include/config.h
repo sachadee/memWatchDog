@@ -4,12 +4,10 @@
 
 #include <string>
 
-// Declaração das variáveis de configuração (o 'extern' diz ao compilador que elas existem no .cpp)
 extern int cleanAt;
 extern int suspendAt;
 extern int loopSeconds;
 
-// Protótipos das funções
 std::wstring GetConfigFilePath();
 int GetMemoryLoad();
 void LoadSettings();
