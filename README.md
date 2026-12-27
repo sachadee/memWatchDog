@@ -96,6 +96,7 @@ updates the taskbar icon information.
 	. **Exit** → Stop the App.
 
 *Live Monitor:
+
 ![Live Monitor](https://i.ibb.co/VWDzv9rC/mem.gif)
 
 ## 📜 Licence
