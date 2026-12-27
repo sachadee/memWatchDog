@@ -1,6 +1,6 @@
 # 🧹 memWatchDog. Mem Cleaner & Process Freezer
 
-![Live Monitor](https://i.ibb.co/993QMwZV/logo.jpg)
+![logo](im/logo.jpg)
 
 ## The watchdog of your memory
 
