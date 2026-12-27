@@ -5,7 +5,7 @@
 ## The watchdog of your memory
 
 
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](#)
+[![Build Status](im/build-passing-brightgreen.svg)](#)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows-lightgrey.svg)](#)
 [![C++](https://img.shields.io/badge/language-C++-orange.svg)](#)
