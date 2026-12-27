@@ -6,7 +6,7 @@
 
 
 [![Build Status](im/build-passing-brightgreen.svg)](#)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MIT](im/license-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows-lightgrey.svg)](#)
 [![C++](https://img.shields.io/badge/language-C++-orange.svg)](#)
 [![JS](https://img.shields.io/badge/language-JS_HTML_CSS-yellow.svg)](#)
@@ -98,7 +98,7 @@ updates the taskbar icon information.
 
 *Live Monitor:
 
-![Live Monitor](https://i.ibb.co/VWDzv9rC/mem.gif)
+![Live Monitor](im/68747470733a2f2f692e6962622e636f2f5657447a763972432f6d656d2e676966.gif)
 
 ## 📜 Licence
 This project is distributed under the MIT license.
