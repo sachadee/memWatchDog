@@ -12,7 +12,8 @@
 [![JS](https://img.shields.io/badge/language-JS_HTML_CSS-yellow.svg)](#)
 [![GitHub release](https://img.shields.io/github/v/release/SachaDee/memWatchDog?color=blue&label=latest%20release)](https://github.com/SachaDee/memWatchDog/releases/latest)
 
-A Windows utility that monitors memory usage in real time, clears resource-heavy processes, and can temporarily suspend the process consuming the most RAM to prevent system freezes.
+A Windows utility that monitors memory usage in real time, clears resource-heavy processes, and can temporarily suspend the process consuming the most RAM to prevent system freezes. Usefull for low ram system!!!
+
 Developed by  **SachaDee - 2026**.
 
 ---
